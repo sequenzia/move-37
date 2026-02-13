@@ -1,0 +1,12 @@
+### Emerging Architectures
+- **Nested Learning**
+	- A New Paradigm: Nested Learning treats models as nested optimizations with distinct context flows and update frequencies, unifying architecture and optimization.
+	- Continual Memory: CMS addresses catastrophic forgetting through variable-speed updates that bridge short-term and long-term storage.
+	- The HOPE Architecture: HOPE treats optimizers as associative memories, outperforming Transformers in long-context reasoning and continual learning.
+- **State Space Models (SSMs)**
+	- Different trade-offs for maintaining state over long sequences
+	- Linear scaling with sequence length vs. quadratic for attention
+	- Architectures like Mamba offer alternative memory mechanisms
+- **World Models**
+	- Persistent internal representations of environment state
+	- Memory as simulation rather than retrieval
